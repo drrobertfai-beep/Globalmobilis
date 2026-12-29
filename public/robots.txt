@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Account, dashboard, per-user and API routes — not for indexing
+Disallow: /api/
+Disallow: /dashboard
+Disallow: /messages
+Disallow: /profile
+Disallow: /login
+Disallow: /signup
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /consultation
+Disallow: /survey
+Disallow: /rewards
+Disallow: /r/
+
+Sitemap: https://globalmobilis.com/sitemap.xml
